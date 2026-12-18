@@ -1,0 +1,9 @@
+model,preparation_time,ranking_time_per_user,model_space,peak_working_space
+Popularity,O(I + P),O(S),O(P),O(P)
+User CF,O(U²P + I),O(U log U + NP + S),O(U²),O(U² + I + P)
+Item CF,O(I + P),O(I + U + P + S),O(I + P),O(I + U + P)
+Content,O(L + P + T),O(HT + L + S),O(L + P),O(L + P + T)
+Difficulty,O(I + P),O(P + S),O(U + P),O(I + U + P)
+Attempt CF,O(U²P + I),O(U log U + NP + S),O(U² + I),O(U² + I + P)
+Multi-feature,O(I + L + P + T),O(HT + L + P + S),O(L + U + P),O(I + L + U + P + T)
+WAHR,O(U²P + I + E log E + L + UT + P),O(U log U + NP + L + P + T + S),O(U² + I + UT + L + P),O(U² + I + E + UT + L + P)
